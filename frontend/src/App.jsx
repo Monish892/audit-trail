@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const API_BASE_URL = 'http://localhost:4000'
+const API_BASE_URL = 'https://audit-trail-uxm0.onrender.com'
 
 function App() {
   const [content, setContent] = useState('')
